@@ -443,6 +443,8 @@ _____________________________________________
 
 ---
 
+e
+
 ## Backup konfiguracji (opcjonalnie)
 
 - [ ] Wykonano backup MikroTik (`/export file=backup`)
